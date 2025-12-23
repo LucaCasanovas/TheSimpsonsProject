@@ -1,0 +1,66 @@
+.character-card {
+  background: #fff;
+  border: 4px solid #000;
+  border-radius: 0;
+  box-shadow: 
+    6px 6px 0px #000,
+    8px 8px 0px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.character-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 
+    10px 10px 0px #000,
+    12px 12px 0px rgba(0, 0, 0, 0.3);
+}
+
+.character-card__image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.character-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.character-card__content {
+  padding: 1rem;
+}
+
+.character-card__name {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+  font-weight: 900;
+  font-family: 'Arial Black', 'Arial Bold', Arial, sans-serif;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.character-card__occupation {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.character-card__age {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666;
+}
+
